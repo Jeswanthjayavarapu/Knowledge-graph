@@ -1,0 +1,6 @@
+streamlit
+pillow
+pytesseract
+python-dotenv
+neo4j
+openai
